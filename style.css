@@ -1,0 +1,40 @@
+/* A checked tablecloth with the games served on it. Bold stops at 700: heavier Segoe UI has no Hebrew. */
+:root { color-scheme: only light; --ink: #2b2118; --paper: #fffdf6; --yolk: #ffb703; --tomato: #e8412e; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 system-ui, "Segoe UI", Arial, sans-serif;
+  background-color: #fff6e6;
+  background-image: linear-gradient(90deg, #e8412e1f 50%, transparent 50%), linear-gradient(#e8412e1f 50%, transparent 50%);
+  background-size: 72px 72px;
+}
+.page { max-width: 1120px; margin: 0 auto; padding: 16px 20px 40px; }
+.lang { text-align: end; }
+.lang a, footer a { color: var(--ink); background: var(--paper); border-radius: 8px; padding: 8px 12px; display: inline-block; }
+header { text-align: center; margin: 4px 0 30px; }
+.mark { display: block; width: min(570px, 94%); height: auto; margin: 0 auto; }
+h1 { margin: 0; line-height: 1; }
+.lead { display: inline-block; margin: 14px 0 0; padding: 6px 20px; font-size: 1.15em; font-weight: 600; background: var(--paper); border-radius: 12px; text-wrap: balance; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 30px; margin: 0; padding: 0; list-style: none; }
+.game {
+  position: relative; display: flex; flex-direction: column; height: 100%; background: var(--paper);
+  border: 4px solid var(--ink); border-radius: 22px; overflow: hidden; box-shadow: 0 8px 0 var(--ink);
+  transition: transform .16s cubic-bezier(.23, 1, .32, 1), box-shadow .16s cubic-bezier(.23, 1, .32, 1);
+}
+.game img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; border-bottom: 4px solid var(--ink); }
+.text { display: flex; flex-direction: column; flex: 1; padding: 14px 22px 22px; }
+h2 { margin: 0; font-size: 1.5em; line-height: 1.25; }
+.text p { margin: 6px 0 18px; flex: 1; }
+.play { /* the whole card is the link */
+  align-self: flex-start; font-size: 1.15em; font-weight: 700; color: var(--ink); background: var(--yolk);
+  border: 3px solid var(--ink); border-radius: 14px; padding: 9px 30px; text-decoration: none;
+}
+.play::after { content: ""; position: absolute; inset: 0; }
+.play:focus-visible { outline: none; }
+.game:focus-within { outline: 5px solid #14595b; outline-offset: 4px; }
+.game:active { transform: translateY(5px); box-shadow: 0 3px 0 var(--ink); }
+@media (hover: hover) and (pointer: fine) { .game:hover { transform: translateY(-3px); box-shadow: 0 11px 0 var(--ink); } }
+@media (prefers-reduced-motion: reduce) { .game { transition: none; } .game:hover, .game:active { transform: none; } }
+footer { margin-top: 38px; text-align: center; font-size: .95em; }
+footer p { display: inline-block; margin: 0; padding: 8px 18px; background: var(--paper); border-radius: 12px; }
+footer a { padding: 6px 4px; }
+a:focus-visible { outline: 4px solid #14595b; outline-offset: 2px; }
