@@ -14,7 +14,7 @@ header { text-align: center; margin: 4px 0 30px; }
 .mark { display: block; width: min(570px, 94%); height: auto; margin: 0 auto; }
 h1 { margin: 0; line-height: 1; }
 .lead { display: inline-block; margin: 14px 0 0; padding: 6px 20px; font-size: 1.15em; font-weight: 600; background: var(--paper); border-radius: 12px; text-wrap: balance; }
-.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 30px; margin: 0; padding: 0; list-style: none; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 30px; margin: 0; padding: 0; list-style: none; }
 .game {
   position: relative; display: flex; flex-direction: column; height: 100%; background: var(--paper);
   border: 4px solid var(--ink); border-radius: 22px; overflow: hidden; box-shadow: 0 8px 0 var(--ink);
